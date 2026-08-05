@@ -169,7 +169,7 @@ parameters are added, timing-based padding oracles will be taken into account wi
 The tool also implements the combination of a reflection and two padding oracle attacks to achieve an authentication
 bypass over an `opc.tcp` secure channel. You can run this by adding the `--bypass-opn` flag to the `reflect` command:
 
-    opcattack.py reflect https://<host>:<port>/ --bypass-opn
+    opcattack.py reflect opc.tcp://<host>:<port>/ --bypass-opn
 
 If the padding oracle is timing based you can also add `-T` and `-C` parameters.
 
